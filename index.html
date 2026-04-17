@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>タワーバトル</title>
+  <style>
+    body {
+      margin: 0;
+      background: #1a1a2e;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: sans-serif;
+    }
+    canvas {
+      border: 2px solid #444;
+      background: #16213e;
+    }
+    #ui {
+      position: absolute;
+      top: 20px;
+      color: white;
+      font-size: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div id="ui">クリックまたはスペースキーで積む！</div>
+  <canvas id="game" width="400" height="600"></canvas>
+  <script src="game.js"></script>
+</body>
+</html>
